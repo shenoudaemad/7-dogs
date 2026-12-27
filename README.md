@@ -10,11 +10,11 @@ Three ways to open a message: **your face** (on-device face recognition), **your
 
 | Identity | Directory | Locked message |
 | --- | --- | --- |
-| ![identity](docs/01-identity.png) | ![directory](docs/02-directory.png) | ![locked](docs/03-chat-locked.png) |
+| ![identity](shot-identity.png) | ![directory](shot-directory.png) | ![locked](shot-locked.png) |
 
 | Unlock sheet | After biometric unlock |
 | --- | --- |
-| ![unlock](docs/04-decrypt-sheet.png) | ![open](docs/05-chat-open.png) |
+| ![unlock](shot-unlock.png) | ![open](shot-open.png) |
 
 ## What it does
 
@@ -30,7 +30,7 @@ Three ways to open a message: **your face** (on-device face recognition), **your
 
 ## Install
 
-1. Download `SEVEN.apk` from the [latest release](../../releases/latest).
+1. Download `7Dogs.apk` from the [latest release](../../releases/latest).
 2. Allow install from unknown sources when Android asks.
 3. Open SEVEN, pick a username, keep or change the generated fallback passphrase, tap **توليد المفاتيح والدخول**.
 
@@ -71,7 +71,7 @@ tools/interop/      Java ↔ WebCrypto interoperability test
 ```bash
 # JDK 17 + Android SDK platform 34 and build-tools 34.0.0
 export SDK=/path/to/android-sdk JAVA_HOME=/path/to/jdk17
-./tools/build-apk.sh        # → build/SEVEN.apk
+./tools/build-apk.sh        # → build/7Dogs.apk
 ```
 
 ## Notes
