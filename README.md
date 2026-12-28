@@ -32,7 +32,7 @@ Three ways to open a message: **your face** (on-device face recognition), **your
 
 1. Download `7Dogs.apk` from the [latest release](../../releases/latest).
 2. Allow install from unknown sources when Android asks.
-3. Open SEVEN, pick a username, keep or change the generated fallback passphrase, tap **توليد المفاتيح والدخول**.
+3. Open 7 Dogs, pick a username, keep or change the generated fallback passphrase, tap **توليد المفاتيح والدخول**.
 
 Requires Android 9 (API 28) or newer and a device with a fingerprint or face sensor for the biometric path (the passphrase always works as a fallback).
 
